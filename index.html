@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3Tirad👑</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Tahoma', sans-serif;
+    background-color: #6a0dad; /* الخلفية العامة أرجواني */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+  }
 
-## Getting Started
+  h1 {
+    font-size: 3rem;
+    color: #ffcc00;
+    margin: 10px 0;
+  }
 
-First, run the development server:
+  p {
+    font-size: 1.2rem;
+    margin: 10px 0 20px;
+    color: #f2f2f2;
+  }
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+  /* الغلاف الأزرق ثابت */
+  .cover-img {
+    width: 100%;
+    max-height: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background-color: #0000ff; /* أزرق ثابت */
+  }
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+  /* البروفيل جوه الدائرة مع تأثير RGB على الحدود */
+  .rgb-img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 4px solid white; /* الحدود الأساسية */
+    margin-bottom: 20px;
+    object-fit: cover;
+    object-position: center;
+    overflow: hidden;
+    image-rendering: auto;
+    background: none;
+    animation: rgbBorder 5s infinite linear; /* تأثير RGB */
+  }
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+  @keyframes rgbBorder {
+    0% { border-color: red; }
+    33% { border-color: lime; }
+    66% { border-color: blue; }
+    100% { border-color: red; }
+  }
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+  .social-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+  }
 
-## Learn More
+  /* أيقونات السوشيال أرجواني */
+  .social-links a {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #6a0dad;
+    background: #111;
+    border-radius: 10px;
+    transition: all 0.3s;
+    font-size: 24px;
+  }
 
-To learn more about Next.js, take a look at the following resources:
+  .social-links a:hover {
+    background: #ffcc00;
+    color: #000;
+  }
+</style>
+</head>
+<body>
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+<!-- الغلاف الأزرق ثابت -->
+<div class="cover-img"></div>
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+<!-- البروفيل جوه الدائرة مع تأثير RGB على الحدود -->
+<img src="InShot_٢٠٢٥٠٩٠٥_٢٢١٤٢٤٨٧٥.jpg" alt="3Tirad👑" class="rgb-img">
 
-## Deploy on Vercel
+<h1>3Tirad👑</h1>
+<p>من تواضع لله رفعه الله ♥</p>
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+<!-- روابط السوشيال أيقونات مربعة -->
+<div class="social-links">
+  <a href="https://www.tiktok.com/@3tarid1" target="_blank"><i class="fab fa-tiktok"></i></a>
+  <a href="https://www.youtube.com/@3tarid" target="_blank"><i class="fab fa-youtube"></i></a>
+  <a href="https://discord.gg/wVgkyRqy" target="_blank"><i class="fab fa-discord"></i></a>
+  <a href="https://www.instagram.com/3tarid1" target="_blank"><i class="fab fa-instagram"></i></a>
+</div>
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</body>
+</html>
